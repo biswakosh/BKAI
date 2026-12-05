@@ -1,0 +1,1 @@
+function e(t){return new Date(t).toLocaleDateString(`en-US`,{year:`numeric`,month:`short`,day:`numeric`,timeZone:`UTC`})}export{e as t};

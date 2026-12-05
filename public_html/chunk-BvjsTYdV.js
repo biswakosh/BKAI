@@ -1,0 +1,1 @@
+import{cr as y,h as ae}from"./main-HYJO72LW.js?v=bk3";async function a(r){try{if(typeof navigator<`u`&&navigator.clipboard)return await navigator.clipboard.writeText(r),!0}catch{}return!1}function u(){let r=y(ae);return async(i,o)=>{let t=await a(i);return t?r.success(o.success):r.error(o.error),t}}export{u as t};

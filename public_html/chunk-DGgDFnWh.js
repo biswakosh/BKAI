@@ -1,0 +1,1 @@
+import{f as e$1}from"./main-HYJO72LW.js?v=bk3";function e(o){o.scrollTo({top:o.scrollHeight,behavior:e$1()?`auto`:`smooth`})}export{e as t};

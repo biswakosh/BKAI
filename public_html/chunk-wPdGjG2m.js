@@ -1,0 +1,1 @@
+function n(o,e){return o()?e().errors()[0]?.message:void 0}function i(...o){for(let e of o){let r=e();if(r.invalid()){r.focusBoundControl();return}}}export{n,i as t};
